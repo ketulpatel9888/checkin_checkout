@@ -1,13 +1,10 @@
-# TODO - PostgreSQL Migration Plan
+# Worker Sign-Up Feature - TODO
 
-## Steps
-- [x] 1. Plan approved by user (PostgreSQL only)
-- [x] 2. Update `package.json` - remove `sql.js`, add `pg` + `dotenv`
-- [x] 3. Rewrite `database.js` - use PostgreSQL `Pool` (tables + seed data)
-- [x] 4. Rewrite `server.js` - convert all routes to async/await PostgreSQL queries
-- [x] 5. Add `.env` support for `DATABASE_URL`
-- [x] 6. Update `README.md` with Neon + Glitch/Render deployment steps
-- [x] 7. Run `npm install` to install new dependencies (pg + dotenv added, sql.js removed)
-- [x] 8. Verify syntax of server.js and database.js
-- [x] 9. Provide step-by-step free online deployment guide (Neon + Render)
+## Steps to Complete
 
+- [x] 1. Add `POST /api/worker/signup` endpoint in `server.js`
+- [x] 2. Create `public/register.html` - worker registration page
+- [x] 3. Add signup form handler in `public/js/auth.js`
+- [x] 4. Add "Worker Sign Up" link in `public/index.html`
+- [x] 5. Add "Sign up here" link in `public/login.html`
+- [x] 6. Test the signup flow
